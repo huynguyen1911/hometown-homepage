@@ -1,0 +1,160 @@
+body {
+    margin: 0;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    color: #212529;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url("./images/vietnam_landscape.jpeg");
+    height: 800px;
+    background-size: cover;
+    background-position: center;
+    color: #FAFAF7;
+    background-color: rgba(52, 78, 65, 0.3);
+}
+
+h1, h2, h3, h4, p {
+    text-shadow: 0 0 2px black;
+}
+
+#header-title {
+    margin-top: 300px;
+    font-size: 60px;
+    margin-bottom: 0;
+    background-color: #344E41;
+}
+
+#header-subtitle {
+    margin-top: 10px;
+    font-size: 28px;
+    background-color: #588157;
+}
+
+.intro {
+    padding: 5px 10px 0;
+    border-radius: 10px;
+}
+
+#activities {
+    color: #212529;
+    /* background-color: #dbfeb8; */
+    background: linear-gradient(180deg, #F8F9FA 0%, #DAD7CD 100%);
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 40px;
+}
+
+#activities-title {
+    padding-top: 80px;
+    margin: 0 auto 80px;
+    font-size: 36px;
+    color: #344E41;
+}
+
+.activities-title {
+    font-size: 28px;
+    margin: 20px 0;
+    color: #344E41;
+}
+
+.activities-img {
+    width: 300px;
+    height: 300px;
+    margin: 20px auto;
+    border-radius: 50%;
+    background-size: cover;
+    transition: transform 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.activities-img:hover {
+    transform: scale(1.05);
+}
+
+#activities-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.activities-about {
+    width: 350px;
+    margin: 0 auto;
+    font-size: 20px;
+    line-height: 1.5;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.activities-about:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+#food {
+    background-image: url("./images/food.jpg");
+}
+
+#nature {
+    background-image: url("./images/nature.avif");
+}
+
+#specialty {
+    background-image: url("./images/specialty.jpg");
+}
+
+.activities-todo {
+    line-height: 1.7;
+    margin: 0 20px;
+}
+
+#guide-card {
+    display: flex;
+    width: 500px;
+    height: 250px;
+    margin: 80px auto;
+    padding: 20px;
+    border: 2px solid #588157;
+    border-radius: 10px;
+    background-color: #DAD7CD;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: box-shadow 0.3s ease;
+}
+
+#guide-card:hover {
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+#guide-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    float: left;
+    margin-right: 20px;
+    padding-top: 20px;
+}
+
+#guide-info {
+    line-height: 1.6;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+#guide-name {
+    font-weight: 600;
+}
+
+#guide {
+    background-image: linear-gradient(rgba(248, 249, 250, 0.85), rgba(255, 255, 255, 0.92)),
+    url("./images/ruong.jpg");
+    background-size: cover;
+    padding: 60px 0;
+    background-position: center;
+}
